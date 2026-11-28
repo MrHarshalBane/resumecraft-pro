@@ -1,6 +1,11 @@
 # 📄 ResumeCraft Pro | Unified Resume Maker
 
-> **Combined Full-Stack Resume Builder** uniting **[Naukri Code360 Resume Maker 2 (Redux)](https://www.naukri.com/code360/web-development/resume-maker-2_10140585)** and **[Resume Maker (React Firebase Context)](https://www.naukri.com/code360/web-development/resume-maker-react-firebase-context_9872453)** into a single, cohesive, production-grade application ready for **GitHub Pages**.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2ea44f?style=for-the-badge&logo=github)](https://mrharshalbane.github.io/resumecraft-pro/)
+[![GitHub Actions CI](https://img.shields.io/badge/CI%2FCD-Passing-blue?style=for-the-badge&logo=githubactions)](https://github.com/MrHarshalBane/resumecraft-pro/actions)
+
+> **Live Application URL:** **[https://mrharshalbane.github.io/resumecraft-pro/](https://mrharshalbane.github.io/resumecraft-pro/)**
+>
+> **Combined Full-Stack Resume Builder** uniting **[Naukri Code360 Resume Maker 2 (Redux)](https://www.naukri.com/code360/web-development/resume-maker-2_10140585)** and **[Resume Maker (React Firebase Context)](https://www.naukri.com/code360/web-development/resume-maker-react-firebase-context_9872453)** into a single, cohesive, production-grade application published on **GitHub Pages**.
 
 ---
 
